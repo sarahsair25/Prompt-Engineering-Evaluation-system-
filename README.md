@@ -80,7 +80,7 @@ Pick any two prompt versions from history and run a head-to-head AI comparison:
 ### Installation
 
 ```bash
-git clone https://github.com/sarahsair/prompt-eval-system.git
+git clone https://github.com/sarahsair25/prompt-eval-system.git
 cd prompt-eval-system
 npm install
 ```
