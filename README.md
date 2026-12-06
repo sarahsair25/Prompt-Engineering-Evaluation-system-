@@ -2,7 +2,7 @@
 
 # ⌬ Prompt Engineering Evaluation System
 
-> AI-powered prompt analysis, scoring, and optimization — built for engineers who care about production reliability.
+>  A React app on the Claude API that scores, compares, and refines LLM prompts on clarity, specificity, robustness, efficiency, and alignment, with prompt versioning and hallucination-risk analysis. AI-powered prompt analysis, scoring, and optimization  built for engineers who care about production reliability
 
 ![Version](https://img.shields.io/badge/version-1.0.0-4f8ef7?style=flat-square)
 ![Model](https://img.shields.io/badge/model-claude--sonnet--4-36d17e?style=flat-square)
