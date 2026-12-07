@@ -148,16 +148,12 @@ It's also a demonstration of what's possible when you treat the Anthropic API as
 
 ## About the Author
 
-I'm a **Generative AI Engineer** with 10+ years in IT infrastructure and systems engineering. I specialize in building production-ready LLM systems — RAG pipelines, prompt systems, model evaluation frameworks, and AI-powered applications in Python.
-
-I build systems that work for real users at scale, not just in notebooks.
+I'm Sarah, a generative AI and data engineer in Plainfield, Illinois. I build LLM apps and automation pipelines in Python and JavaScript. You can find my other projects on my GitHub profile 
 
 **Open to:** Generative AI Engineering · AI/ML Engineering · Prompt Engineering · Applied AI roles
-
-
 
 ---
 
 ## License
 
-MIT — use it, fork it, build on it.
+MIT. use it, fork it, build on it.
