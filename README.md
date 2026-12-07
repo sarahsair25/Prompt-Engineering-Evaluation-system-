@@ -2,7 +2,9 @@
 
 # ⌬ Prompt Engineering Evaluation System
 
->  A React app on the Claude API that scores, compares, and refines LLM prompts on clarity, specificity, robustness, efficiency, and alignment, with prompt versioning and hallucination-risk analysis. AI-powered prompt analysis, scoring, and optimization  built for engineers who care about production reliability
+> 
+A React app that uses the Claude API to score, compare, and improve prompts
+
 
 ![Version](https://img.shields.io/badge/version-1.0.0-4f8ef7?style=flat-square)
 ![Model](https://img.shields.io/badge/model-claude--sonnet--4-36d17e?style=flat-square)
@@ -14,16 +16,22 @@
 
 Most prompt engineers test prompts by feel. This tool makes it measurable.
 
-The **Prompt Engineering Evaluation System** is a full-stack React application powered by the Claude API that scores, analyzes, compares, and automatically refines LLM prompts — giving you objective, structured feedback instead of guesswork.
+The **Prompt Engineering Evaluation System** is a full-stack React application powered by the Claude API that scores, analyzes, compares, and automatically refines LLM prompts — giving you objective, structured feedback instead of guesswork.I usually judge prompts by feel, and I wanted a way to measure them instead. You paste in a prompt, pick a task type, and the app gives you a score, a list of strengths and weaknesses, and ideas to make the prompt better.
 
-Built by a Generative AI engineer with 10+ years of IT infrastructure experience, this tool reflects a core belief: **production AI systems need to be measurable, not just impressive in demos.**
-
+## What it does
+Evaluate. Paste a prompt and choose a task type
 ---
 
 ## Features
 
 ### Evaluate
 Paste any prompt, select a task type, and get a full AI-generated evaluation in seconds:
+● An overall score from 0 to 100
+● A score for each of five things: clarity, specificity, robustness, efficiency, and alignment
+● A hallucination risk rating: low, medium, or high
+● Strengths and weaknesses
+● Suggestions for improving the prompt, ranked by impact
+●A sample of what the prompt would probably produce
 
 - **Overall score** (0–100) with quality label
 - **5-dimension breakdown**: Clarity · Specificity · Robustness · Efficiency · Alignment
@@ -33,10 +41,10 @@ Paste any prompt, select a task type, and get a full AI-generated evaluation in 
 - **Predicted output sample** — what the prompt would likely produce
 
 ### AI Refine
-One click. Claude reads your scores and weaknesses, then rewrites your prompt to directly address them. Re-evaluate instantly to measure the improvement.
+ One click, and Claude rewrites your prompt to fix its weak spots. Evaluate it again to see if the score went up.
 
 ### Version History
-Every evaluation is tracked with version numbers and timestamps. Load any past version back into the editor.
+Every evaluation is saved with a version number and a time. You can load any old version back into the editor
 
 ### Compare
 Pick any two prompt versions from history and run a head-to-head AI comparison:
