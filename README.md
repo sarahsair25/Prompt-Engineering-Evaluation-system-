@@ -1,6 +1,6 @@
 
 
-# ⌬ Prompt Engineering Evaluation System
+# Prompt Engineering Evaluation System
 
 > 
 A React app that uses the Claude API to score, compare, and improve prompts
@@ -16,7 +16,7 @@ A React app that uses the Claude API to score, compare, and improve prompts
 
 Most prompt engineers test prompts by feel. This tool makes it measurable.
 
-The **Prompt Engineering Evaluation System** is a full-stack React application powered by the Claude API that scores, analyzes, compares, and automatically refines LLM prompts  giving you objective, structured feedback instead of guesswork.I usually judge prompts by feel, and I wanted a way to measure them instead. You paste in a prompt, pick a task type, and the app gives you a score, a list of strengths and weaknesses, and ideas to make the prompt better.
+The **Prompt Engineering Evaluation System** is a full-stack React application powered by the Claude API that scores, analyzes, compares, and automatically refines LLM prompts,  giving you objective, structured feedback instead of guesswork. I usually judge prompts by feel, and I wanted a way to measure them instead. Paste a prompt, pick a task type, and the app gives you a score, a list of strengths and weaknesses, and ideas to improve it.
 
 ---
 
@@ -39,7 +39,7 @@ Paste any prompt, select a task type, and get a full AI-generated evaluation in 
 - **Predicted output sample** — what the prompt would likely produce
 
 ### AI Refine
- One click, and Claude rewrites your prompt to fix its weak spots. Evaluate it again to see if the score went up.
+ With one click, Claude rewrites your prompt to fix its weak spots. Evaluate it again to see if the score went up.
 
 ### Version History
 Every evaluation is saved with a version number and a time. You can load any old version back into the editor
